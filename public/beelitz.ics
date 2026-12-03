@@ -28,58 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4533fdd41ffa0d50eef886d49ec8@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261202T150000Z
-DTEND:20261202T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-5.l-L1\n\
- nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/v
- ar/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 5.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:29fd5eda72993b9b9f567fb0cb59@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261202T180000Z
-DTEND:20261202T225900Z
-SUMMARY:Megy Christmas
-DESCRIPTION:Kult-Travestie-Star Megy B. präsentiert am 2. Dezember im De
- utschen Haus in Beelitz ihre Show „Megy Christmas“. Mit musikalische
- r Comedy\, frecher Eleganz und winterlicher Travestie entführt sie ihr 
- Publikum in eine zauberhafte Weihnachtswelt. Megy B. verzaubert ihr Publ
- ikum mit einer gelungenen Mischung aus frecher Unverschämtheit\, liebev
- ollem Humor und mitreißenden Melodien. Begleitet[..]\nhttps://beelitz.d
- e/events/megy-christmas/\n\nQuelle: https://beelitz.de/events/megy-chris
- tmas/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
-URL:https://beelitz.de/events/megy-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:ba1c80622670efe8a434366a0431@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261203T150000Z
-DTEND:20261203T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-6.l-L1\n\
- nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/v
- ar/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 6.l-L1
-END:VEVENT
-BEGIN:VEVENT
 UID:fe0bbd5082cdd302e8ae4a777522@beelitz-calendar
 DTSTAMP:19700101T000000Z
 DTSTART:20261203T180000Z
@@ -92,26 +40,8 @@ DESCRIPTION:Am 3. Dezember können Gäste im Deutschen Haus in Beelitz ab
  achten bei Hoppenstedts“: Freuen Sie sich auf zwei humorvolle[..]\nhtt
  ps://beelitz.de/events/loriots-unvergessene-sketche/\n\nQuelle: https://
  beelitz.de/events/loriots-unvergessene-sketche/\nZuletzt mit beelitz.de 
- abgeglichen: 02.12.2026\, 03:45 Uhr
+ abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/loriots-unvergessene-sketche/
-END:VEVENT
-BEGIN:VEVENT
-UID:43e2b7c3bdb2e5be8b614aacf189@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261204T150000Z
-DTEND:20261204T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-7.l-L1\n\
- nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/v
- ar/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 7.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:88c2db52967d74a0fcabe1558f14@beelitz-calendar
@@ -121,7 +51,7 @@ DTEND:20261204T225900Z
 SUMMARY:Weihnachtssingen in Elsholz
 DESCRIPTION:https://beelitz.de/events/weihnachtssingen-in-elsholz-3/\n\nQ
  uelle: https://beelitz.de/events/weihnachtssingen-in-elsholz-3/\nZuletzt
-  mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+  mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/weihnachtssingen-in-elsholz-3/
 END:VEVENT
 BEGIN:VEVENT
@@ -136,7 +66,7 @@ DESCRIPTION:Die nächsten beiden Wochenenden gehören in Klaistow den Sch
  ausen mit bis zu 45 km/h an euch vorbei. Packt euch warm ein und feuert 
  die Teams an! ⏰ Am[..]\nhttps://beelitz.de/events/klaistower-schlitten
  hunderennen-2/\n\nQuelle: https://beelitz.de/events/klaistower-schlitten
- hunderennen-2/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
+ hunderennen-2/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 U
  hr
 URL:https://beelitz.de/events/klaistower-schlittenhunderennen-2/
 END:VEVENT
@@ -149,26 +79,8 @@ LOCATION:Fichtenwalde Marktplatz Eichenstraße
 SUMMARY:Fichtenwalder Zapfenmarkt
 DESCRIPTION:https://beelitz.de/events/fichtenwalder-zapfenmarkt-3/\n\nQue
  lle: https://beelitz.de/events/fichtenwalder-zapfenmarkt-3/\nZuletzt mit
-  beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+  beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-zapfenmarkt-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:97ca3d246c80317c7a4e145dadb7@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261205T150000Z
-DTEND:20261205T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-8.l-L1\n\
- nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/v
- ar/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 8.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:ad0672a97b0c6f388456be598ab0@beelitz-calendar
@@ -179,7 +91,7 @@ SUMMARY:Wittbrietzener Country Weihnacht 2026
 DESCRIPTION:﻿18 Uhr in der Wittbrietzener Dorfkirche\nhttps://beelitz.d
  e/events/country-weihnachten-mit-real-treat/\n\nQuelle: https://beelitz.
  de/events/country-weihnachten-mit-real-treat/\nZuletzt mit beelitz.de ab
- geglichen: 02.12.2026\, 03:45 Uhr
+ geglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/country-weihnachten-mit-real-treat/
 END:VEVENT
 BEGIN:VEVENT
@@ -195,7 +107,7 @@ DESCRIPTION:Die nächsten beiden Wochenenden gehören in Klaistow den Sch
  die Teams an! ⏰ Am[..]\nhttps://beelitz.de/events/klaistower-schlitten
  hunderennen-2/var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events/klaisto
  wer-schlittenhunderennen-2/var/ri-1.l-L1\nZuletzt mit beelitz.de abgegli
- chen: 02.12.2026\, 03:45 Uhr
+ chen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/klaistower-schlittenhunderennen-2/var/ri-1.
  l-L1
 END:VEVENT
@@ -208,27 +120,9 @@ SUMMARY:Gemeinsame Seniorenweihnachtsfeier Elsholz/Wittbrietzen
 DESCRIPTION:https://beelitz.de/events/gemeinsame-seniorenweihnachtsfeier-
  elsholz-wittbrietzen/\n\nQuelle: https://beelitz.de/events/gemeinsame-se
  niorenweihnachtsfeier-elsholz-wittbrietzen/\nZuletzt mit beelitz.de abge
- glichen: 02.12.2026\, 03:45 Uhr
+ glichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/gemeinsame-seniorenweihnachtsfeier-elsholz-
  wittbrietzen/
-END:VEVENT
-BEGIN:VEVENT
-UID:f051b41219c1e15a095af8155e64@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261206T150000Z
-DTEND:20261206T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-9.l-L1\n\
- nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/v
- ar/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 9.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:71427d2ff560efb97cba2f901982@beelitz-calendar
@@ -238,8 +132,8 @@ DTEND:20261206T225900Z
 SUMMARY:Adventskonzert in der Buchholzer Dorfkirche
 DESCRIPTION:﻿\nhttps://beelitz.de/events/adventskonzert-in-der-buchholz
  er-dorfkirche/\n\nQuelle: https://beelitz.de/events/adventskonzert-in-de
- r-buchholzer-dorfkirche/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026
- \, 03:45 Uhr
+ r-buchholzer-dorfkirche/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026
+ \, 08:33 Uhr
 URL:https://beelitz.de/events/adventskonzert-in-der-buchholzer-dorfkirche
  /
 END:VEVENT
@@ -252,8 +146,8 @@ SUMMARY:Weihnachtskonzert des Beelitzer Frauenchores und der Popkantorey
  Werder
 DESCRIPTION:https://beelitz.de/events/weihnachtskonzert-des-beelitzer-fra
  uenchores/\n\nQuelle: https://beelitz.de/events/weihnachtskonzert-des-be
- elitzer-frauenchores/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ elitzer-frauenchores/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/weihnachtskonzert-des-beelitzer-frauenchore
  s/
 END:VEVENT
@@ -271,8 +165,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-10.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-10.l-L1
 END:VEVENT
@@ -290,27 +184,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/\n\
  nQuelle: https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/
-END:VEVENT
-BEGIN:VEVENT
-UID:3dacbbfbc2eb7d8da44026e1d163@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261207T150000Z
-DTEND:20261207T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-10.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 10.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:09f796bd6996b269b5adc1d12563@beelitz-calendar
@@ -325,7 +200,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-1.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-1.l-L1
 END:VEVENT
@@ -343,28 +218,9 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-10.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-10.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:7f2c0263208702b9702397a0dc3f@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261208T150000Z
-DTEND:20261208T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-11.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 11.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:d89029e1d6dab496a7cd5704c367@beelitz-calendar
@@ -380,7 +236,7 @@ DESCRIPTION:Neue Termine für 2026 der SHG „Tinnitus“ Beelitz Clubrau
  ngen bei Jürgen Wolf Tel. 0176-57658430\nhttps://beelitz.de/events/selb
  sthilfegruppe-tinnitus/var/ri-5.l-L1\n\nQuelle: https://beelitz.de/event
  s/selbsthilfegruppe-tinnitus/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeg
- lichen: 02.12.2026\, 03:45 Uhr
+ lichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus/var/ri-5.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -397,65 +253,8 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
  18. Februar\, 18. März\, 15. April\, 13. Mai\, [..]\nhttps://beelitz.de
  /events/fichtenwalder-helfen/var/ri-12.l-L1\n\nQuelle: https://beelitz.d
  e/events/fichtenwalder-helfen/var/ri-12.l-L1\nZuletzt mit beelitz.de abg
- eglichen: 02.12.2026\, 03:45 Uhr
+ eglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen/var/ri-12.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:455d191c73b8a9b0027669cf0f48@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261209T150000Z
-DTEND:20261209T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-12.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 12.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:eca69d1796e5e68379404e827a09@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261210T150000Z
-DTEND:20261210T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-13.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 13.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:1c03d09724f7d74fd4c72e331df0@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261211T150000Z
-DTEND:20261211T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-14.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 14.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:b0dc1878d72402933b60b331fada@beelitz-calendar
@@ -466,7 +265,7 @@ SUMMARY:Fichtenwalder Ausflugsfahrt zum Weihnachtsmarkt in Celle
 DESCRIPTION:https://beelitz.de/events/fichtenwalder-ausflugsfahrt-zum-wei
  hnachtsmarkt-in-celle/\n\nQuelle: https://beelitz.de/events/fichtenwalde
  r-ausflugsfahrt-zum-weihnachtsmarkt-in-celle/\nZuletzt mit beelitz.de ab
- geglichen: 02.12.2026\, 03:45 Uhr
+ geglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-ausflugsfahrt-zum-weihnachtsm
  arkt-in-celle/
 END:VEVENT
@@ -483,28 +282,9 @@ DESCRIPTION:Der Heilstätter Weihnachtsmarkt lädt am 12. und 13. Dezembe
   der Weihnachtsmann nicht fehlen\, der für viele unvergessliche Momente
   und strahlende Gesichter sorgen[..]\nhttps://beelitz.de/events/heilstae
  tter-weihnachtsmarkt/\n\nQuelle: https://beelitz.de/events/heilstaetter-
- weihnachtsmarkt/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45
+ weihnachtsmarkt/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33
   Uhr
 URL:https://beelitz.de/events/heilstaetter-weihnachtsmarkt/
-END:VEVENT
-BEGIN:VEVENT
-UID:d8d914bfee54efc8fe750143bad9@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261212T150000Z
-DTEND:20261212T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-15.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 15.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:a346b71f8929ee5397ad616cd461@beelitz-calendar
@@ -514,7 +294,7 @@ DTEND:20261212T225900Z
 SUMMARY:Lichterglanz in Busendorf
 DESCRIPTION:https://beelitz.de/events/lichterglanz-in-busendorf-4/\n\nQue
  lle: https://beelitz.de/events/lichterglanz-in-busendorf-4/\nZuletzt mit
-  beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+  beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterglanz-in-busendorf-4/
 END:VEVENT
 BEGIN:VEVENT
@@ -531,7 +311,7 @@ DESCRIPTION:Charles Brauer & Uschi Brüning mit Jazztrio Manfred Krugs ei
  legende und genialer Hörbuchsprecher\, liest Weihnachtliches in[..]\nht
  tps://beelitz.de/events/weihnachtliche-erinnerungen-an-manfred-krug-2026
  /\n\nQuelle: https://beelitz.de/events/weihnachtliche-erinnerungen-an-ma
- nfred-krug-2026/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45
+ nfred-krug-2026/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33
   Uhr
 URL:https://beelitz.de/events/weihnachtliche-erinnerungen-an-manfred-krug
  -2026/
@@ -550,27 +330,8 @@ DESCRIPTION:Der Heilstätter Weihnachtsmarkt lädt am 12. und 13. Dezembe
   und strahlende Gesichter sorgen[..]\nhttps://beelitz.de/events/heilstae
  tter-weihnachtsmarkt/var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events/
  heilstaetter-weihnachtsmarkt/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeg
- lichen: 02.12.2026\, 03:45 Uhr
+ lichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/heilstaetter-weihnachtsmarkt/var/ri-1.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:87c297bab06ac3e100264c2cf620@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261213T150000Z
-DTEND:20261213T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-16.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 16.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:64e55f9f74bb32c1e35da371214f@beelitz-calendar
@@ -586,8 +347,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-11.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-11.l-L1
 END:VEVENT
@@ -601,28 +362,9 @@ SUMMARY:Veranstaltungen der Verkehrswacht 2026
 DESCRIPTION:https://beelitz.de/events/veranstaltungen-der-verkehrswacht-2
  026/var/ri-8.l-L1\n\nQuelle: https://beelitz.de/events/veranstaltungen-d
  er-verkehrswacht-2026/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen:
-  02.12.2026\, 03:45 Uhr
+  03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/veranstaltungen-der-verkehrswacht-2026/var/
  ri-8.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:85c5066ec0e248c97be26eb10953@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261214T150000Z
-DTEND:20261214T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-17.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 17.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:4e13abf0acc4eba2bc8cdf190ffa@beelitz-calendar
@@ -637,7 +379,7 @@ DESCRIPTION:Der Beelitzer Heimatverein lädt zum Adventsrundgang. Start i
  ie Mitglieder vor: Märkte in Beelitz\, die Elektrifizierung der Stadt\,
   [..]\nhttps://beelitz.de/events/adventsrundgang-des-heimatvereins/\n\nQ
  uelle: https://beelitz.de/events/adventsrundgang-des-heimatvereins/\nZul
- etzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ etzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/adventsrundgang-des-heimatvereins/
 END:VEVENT
 BEGIN:VEVENT
@@ -654,66 +396,9 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-11.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-11.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:87c811b7a46de879cb6a3bf0b65b@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261215T150000Z
-DTEND:20261215T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-18.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 18.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:acdabc1efc68581c98477fa2c091@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261216T150000Z
-DTEND:20261216T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-19.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 19.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:b154417fd06d29d4ff353f35082c@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261217T150000Z
-DTEND:20261217T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-20.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 20.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:f45eff93a6032e7323ad518c2d88@beelitz-calendar
@@ -728,7 +413,7 @@ DESCRIPTION:MOBILES PLAUDERCAFÉ Lust auf nette Gespräche und eine gemü
  –11:30 Uhr RENEFAN ServiceLeben am Wasserturm\, Blauer Ring 2 Weitere 
  Termine und Ortsteile werden fortlaufend ergänzt.[..]\nhttps://beelitz.
  de/events/mobiles-plaudercafe/\n\nQuelle: https://beelitz.de/events/mobi
- les-plaudercafe/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45
+ les-plaudercafe/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33
   Uhr
 URL:https://beelitz.de/events/mobiles-plaudercafe/
 END:VEVENT
@@ -745,27 +430,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/\n\nQuelle: https://
  beelitz.de/events/lichterzauber-beelitz-2026/\nZuletzt mit beelitz.de ab
- geglichen: 02.12.2026\, 03:45 Uhr
+ geglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:7ffc3d6599029cc5e778f5885fe9@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261218T150000Z
-DTEND:20261218T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-21.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 21.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:c01b8c4180dc46781c5ce46781bb@beelitz-calendar
@@ -776,7 +442,7 @@ SUMMARY:Fichtenwalder Ausflugsfahrt zum Weihnachtsmarkt in Celle
 DESCRIPTION:https://beelitz.de/events/fichtenwalder-ausflugsfahrt-zum-wei
  hnachtsmarkt-in-celle/var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events
  /fichtenwalder-ausflugsfahrt-zum-weihnachtsmarkt-in-celle/var/ri-1.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-ausflugsfahrt-zum-weihnachtsm
  arkt-in-celle/var/ri-1.l-L1
 END:VEVENT
@@ -790,7 +456,7 @@ DESCRIPTION:Die Weihnachtsgala mit Andrea und Wilfried Peetz auf dem Jako
  bs-Hof in Beelitz. Karten für 15 Euro gibt es vor Ort und in der Touris
  t-Info Beelitz.\nhttps://beelitz.de/events/weihnachten-faengt-im-herzen-
  an/\n\nQuelle: https://beelitz.de/events/weihnachten-faengt-im-herzen-an
- /\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/weihnachten-faengt-im-herzen-an/
 END:VEVENT
 BEGIN:VEVENT
@@ -806,7 +472,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-1.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-1.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -817,29 +483,10 @@ DTEND:20261219T225900Z
 SUMMARY:Weihnachtskonzert in der Dorfkirche Wittbrietzen
 DESCRIPTION:https://beelitz.de/events/weihnachtskonzert-in-der-dorfkirche
  -wittbrietzen/\n\nQuelle: https://beelitz.de/events/weihnachtskonzert-in
- -der-dorfkirche-wittbrietzen/\nZuletzt mit beelitz.de abgeglichen: 02.12
- .2026\, 03:45 Uhr
+ -der-dorfkirche-wittbrietzen/\nZuletzt mit beelitz.de abgeglichen: 03.12
+ .2026\, 08:33 Uhr
 URL:https://beelitz.de/events/weihnachtskonzert-in-der-dorfkirche-wittbri
  etzen/
-END:VEVENT
-BEGIN:VEVENT
-UID:d313880d4d70495dba7f884d7710@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261219T150000Z
-DTEND:20261219T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-22.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-22.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 22.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:27aea3bdbf9ae485440f2260765f@beelitz-calendar
@@ -855,7 +502,7 @@ DESCRIPTION:Weihnachtsmarkt an der Beelitzer Bockwindmühle 2026 Traditio
  r Festliche Bläserstücke mit[..]\nhttps://beelitz.de/events/weihnachts
  markt-an-der-beelitzer-bockwindmuehle-2026/\n\nQuelle: https://beelitz.d
  e/events/weihnachtsmarkt-an-der-beelitzer-bockwindmuehle-2026/\nZuletzt 
- mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/weihnachtsmarkt-an-der-beelitzer-bockwindmu
  ehle-2026/
 END:VEVENT
@@ -867,7 +514,7 @@ DTEND:20261220T160000Z
 SUMMARY:Glühweinparty im Café "Alte Wache"
 DESCRIPTION:https://beelitz.de/events/gluehweinparty-im-cafe-alte-wache/\
  n\nQuelle: https://beelitz.de/events/gluehweinparty-im-cafe-alte-wache/\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/gluehweinparty-im-cafe-alte-wache/
 END:VEVENT
 BEGIN:VEVENT
@@ -883,27 +530,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-2.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-2.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-2.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:aed30ea6eb9ed072d9b807dac4cb@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261220T150000Z
-DTEND:20261220T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-23.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-23.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 23.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:7d8e19124870635acd9e7219dda3@beelitz-calendar
@@ -919,8 +547,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-12.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-12.l-L1
 END:VEVENT
@@ -937,27 +565,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-3.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-3.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-3.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:d96cd9b8031426de5d74daf82791@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261221T150000Z
-DTEND:20261221T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-24.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-24.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 24.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:7fa7a2f187a95bf09a054aad542d@beelitz-calendar
@@ -973,7 +582,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-12.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-12.l-L1
 END:VEVENT
@@ -990,27 +599,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-4.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-4.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-4.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:36c9fefa5bd7ebfc4e75855ea1f9@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261222T150000Z
-DTEND:20261222T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-25.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-25.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 25.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:6ad7051ed734ee237d23ccba99b4@beelitz-calendar
@@ -1025,46 +615,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-5.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-5.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-5.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:682890e4413fa17525380514e8f2@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261223T150000Z
-DTEND:20261223T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-26.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-26.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 26.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:e1c060965db2d8cf4c0363c17b91@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261224T150000Z
-DTEND:20261224T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-27.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-27.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 27.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:38660f6a28c033c54041deaddc96@beelitz-calendar
@@ -1075,7 +627,7 @@ SUMMARY:Veranstaltung auf den Jakobs-Höfen
 DESCRIPTION:﻿﻿\nhttps://beelitz.de/events/veranstaltung-auf-den-jakob
  s-hoefen/var/ri-8.l-L1\n\nQuelle: https://beelitz.de/events/veranstaltun
  g-auf-den-jakobs-hoefen/var/ri-8.l-L1\nZuletzt mit beelitz.de abgegliche
- n: 02.12.2026\, 03:45 Uhr
+ n: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/veranstaltung-auf-den-jakobs-hoefen/var/ri-
  8.l-L1
 END:VEVENT
@@ -1092,27 +644,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-6.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-6.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-6.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:b4441374fc25e05b6d841dea789c@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261225T150000Z
-DTEND:20261225T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-28.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-28.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 28.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:4394889923466c07dc6281e205ca@beelitz-calendar
@@ -1123,7 +656,7 @@ SUMMARY:Veranstaltung auf den Jakobs-Höfen
 DESCRIPTION:﻿﻿\nhttps://beelitz.de/events/veranstaltung-auf-den-jakob
  s-hoefen/var/ri-9.l-L1\n\nQuelle: https://beelitz.de/events/veranstaltun
  g-auf-den-jakobs-hoefen/var/ri-9.l-L1\nZuletzt mit beelitz.de abgegliche
- n: 02.12.2026\, 03:45 Uhr
+ n: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/veranstaltung-auf-den-jakobs-hoefen/var/ri-
  9.l-L1
 END:VEVENT
@@ -1140,27 +673,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-7.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-7.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-7.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:4b6c1466c69dadc7653a5684e68c@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261226T150000Z
-DTEND:20261226T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-29.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-29.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 29.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:401ce32b008f019f98eae3816a47@beelitz-calendar
@@ -1175,27 +689,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-8.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-8.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-8.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:d8f6a9fbe67fae62fb9012ccc81d@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261227T150000Z
-DTEND:20261227T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-30.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-30.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 30.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:dae3c4c458bb8d179300ca90e0e3@beelitz-calendar
@@ -1211,8 +706,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-13.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-13.l-L1
 END:VEVENT
@@ -1229,27 +724,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-9.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-9.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-9.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:e80f844e333b27b638dc82cb7637@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261228T150000Z
-DTEND:20261228T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-31.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-31.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 31.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:5d39969d169b1ad6f652eb428463@beelitz-calendar
@@ -1265,7 +741,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-13.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-13.l-L1
 END:VEVENT
@@ -1282,27 +758,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-10.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-10.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-10.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:89d3550820c5a5b310622d665c01@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261229T150000Z
-DTEND:20261229T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-32.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-32.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 32.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:039ea0d1ac9310a4d33cf38fb419@beelitz-calendar
@@ -1317,46 +774,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-11.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-11.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-11.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:ece6bfd555e267cf980ef1b992b8@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261230T150000Z
-DTEND:20261230T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-33.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-33.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 33.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:c047b558da33ac5422e93b79216b@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261231T150000Z
-DTEND:20261231T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-34.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-34.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 34.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:abf0966778b42f5900465e71197f@beelitz-calendar
@@ -1371,27 +790,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-12.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-12.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-12.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:884d3a6413f9a68f3ab52d1d93da@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20270101T150000Z
-DTEND:20270101T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-35.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-35.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 35.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:3a6262a76c65571fdf7992cbeef4@beelitz-calendar
@@ -1406,27 +806,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-13.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-13.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-13.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:4beee72fd402800b835c28d18c5a@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20270102T150000Z
-DTEND:20270102T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-36.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-36.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 36.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:1c428031433ee46670f8f0ff4dcc@beelitz-calendar
@@ -1441,27 +822,8 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-14.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-14.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-14.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:1f710e55994970b1d6fb3d709e3e@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20270103T150000Z
-DTEND:20270103T150000Z
-SUMMARY:ZEITREISE – Eine Geschichte aus Licht
-DESCRIPTION:Wenn die Dunkelheit über einen der außergewöhnlichsten his
- torischen Orte Europas fällt\, beginnt eine faszinierende Reise durch m
- ehr als 100 Jahre Geschichte. ZEITREISE – eine Geschichte aus Licht ve
- rwandelt die Beelitzer Heilstätten in eine spektakuläre Erlebniswelt a
- us Licht\, Klang\, monumentalen Installationen und Projektionen. Auf ein
- em rund 90-minütigen Parcours reisen die Besucher durch die[..]\nhttps:
- //beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-37.l-L1\n
- \nQuelle: https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/
- var/ri-37.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 U
- hr
-URL:https://beelitz.de/events/zeitreise-eine-geschichte-aus-licht/var/ri-
- 37.l-L1
 END:VEVENT
 BEGIN:VEVENT
 UID:a6707a42272936840205acb4a6e2@beelitz-calendar
@@ -1477,8 +839,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-14.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-14.l-L1
 END:VEVENT
@@ -1496,8 +858,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-1.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.202
- 6\, 03:45 Uhr
+ hilfe-krebs/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.202
+ 6\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  1.l-L1
 END:VEVENT
@@ -1515,7 +877,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-14.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-14.l-L1
 END:VEVENT
@@ -1532,8 +894,8 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
  ionen zur Lösung abzuholen? Zu folgenden Themen beantworten Ihre Fragen
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/\n\nQuelle: https://beelitz.d
- e/events/fichtenwalder-helfen-2/\nZuletzt mit beelitz.de abgeglichen: 02
- .12.2026\, 03:45 Uhr
+ e/events/fichtenwalder-helfen-2/\nZuletzt mit beelitz.de abgeglichen: 03
+ .12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/
 END:VEVENT
 BEGIN:VEVENT
@@ -1549,7 +911,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-15.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-15.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-15.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1565,7 +927,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-16.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-16.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-16.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1576,7 +938,7 @@ DTEND:20270108T225900Z
 SUMMARY:Fastnachten in Buchholz
 DESCRIPTION:https://beelitz.de/events/fastnachten-in-buchholz/\n\nQuelle:
   https://beelitz.de/events/fastnachten-in-buchholz/\nZuletzt mit beelitz
- .de abgeglichen: 02.12.2026\, 03:45 Uhr
+ .de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fastnachten-in-buchholz/
 END:VEVENT
 BEGIN:VEVENT
@@ -1592,7 +954,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-17.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-17.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-17.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1603,7 +965,7 @@ DTEND:20270109T225900Z
 SUMMARY:Fastnachten in Buchholz
 DESCRIPTION:https://beelitz.de/events/fastnachten-in-buchholz/var/ri-1.l-
  L1\n\nQuelle: https://beelitz.de/events/fastnachten-in-buchholz/var/ri-1
- .l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ .l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fastnachten-in-buchholz/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1619,7 +981,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-18.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-18.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-18.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1636,8 +998,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-15.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-15.l-L1
 END:VEVENT
@@ -1654,7 +1016,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-2.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-2.l-L1
 END:VEVENT
@@ -1672,7 +1034,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-15.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-15.l-L1
 END:VEVENT
@@ -1684,7 +1046,7 @@ DTEND:20270112T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  \n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz
- /\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
 END:VEVENT
 BEGIN:VEVENT
@@ -1695,7 +1057,7 @@ DTEND:20270113T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/\n\n
  Quelle: https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/\nZulet
- zt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ zt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/
 END:VEVENT
 BEGIN:VEVENT
@@ -1706,7 +1068,7 @@ DTEND:20270117
 SUMMARY:Fastnachten in Wittbrietzen
 DESCRIPTION:https://beelitz.de/events/fastnachten-in-wittbrietzen-4/\n\nQ
  uelle: https://beelitz.de/events/fastnachten-in-wittbrietzen-4/\nZuletzt
-  mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+  mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fastnachten-in-wittbrietzen-4/
 END:VEVENT
 BEGIN:VEVENT
@@ -1722,7 +1084,7 @@ DESCRIPTION:s wird ein Abend mit einer unverwechselbaren Stimme\, berühr
  ler Musikgeschichte geschrieben hat\, verspricht ein Konzerterlebnis\, d
  as[..]\nhttps://beelitz.de/events/dirk-michaelis-im-deutschen-haus/\n\nQ
  uelle: https://beelitz.de/events/dirk-michaelis-im-deutschen-haus/\nZule
- tzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ tzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/dirk-michaelis-im-deutschen-haus/
 END:VEVENT
 BEGIN:VEVENT
@@ -1739,8 +1101,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-16.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-16.l-L1
 END:VEVENT
@@ -1752,8 +1114,8 @@ DTEND:20270118T225900Z
 SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/\n\nQuelle: https://beelitz.de/events/sicher-mobil-veranstaltu
- ng-der-verkehrswacht/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ ng-der-verkehrswacht/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/
 END:VEVENT
@@ -1771,7 +1133,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-16.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-16.l-L1
 END:VEVENT
@@ -1783,7 +1145,7 @@ DTEND:20270123T170000Z
 SUMMARY:Wittbrietzener Kinder-Fastnachten
 DESCRIPTION:https://beelitz.de/events/wittbrietzener-kinder-fastnachten-3
  /\n\nQuelle: https://beelitz.de/events/wittbrietzener-kinder-fastnachten
- -3/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ -3/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/wittbrietzener-kinder-fastnachten-3/
 END:VEVENT
 BEGIN:VEVENT
@@ -1799,7 +1161,7 @@ DESCRIPTION:WOLOSODON – eine Reise durch das (Klang-) Universum Drei Mu
  gt. Im Anschluss an das Konzert sind alle[..]\nhttps://beelitz.de/events
  /arche-kultur-praesentiert-full-moon-drumming/\n\nQuelle: https://beelit
  z.de/events/arche-kultur-praesentiert-full-moon-drumming/\nZuletzt mit b
- eelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ eelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/arche-kultur-praesentiert-full-moon-drummin
  g/
 END:VEVENT
@@ -1811,7 +1173,7 @@ DTEND:20270124T160000Z
 SUMMARY:Beelitzer Tanzkaffee
 DESCRIPTION:https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-1.l-L
  1\n\nQuelle: https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-1.l
- -L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ -L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1828,8 +1190,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-17.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-17.l-L1
 END:VEVENT
@@ -1847,7 +1209,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-17.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-17.l-L1
 END:VEVENT
@@ -1859,8 +1221,8 @@ DTEND:20270127T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-1.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ nde-4/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-1.l-L
  1
 END:VEVENT
@@ -1878,8 +1240,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-18.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-18.l-L1
 END:VEVENT
@@ -1897,8 +1259,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-2.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.202
- 6\, 03:45 Uhr
+ hilfe-krebs/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.202
+ 6\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  2.l-L1
 END:VEVENT
@@ -1916,7 +1278,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-18.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-18.l-L1
 END:VEVENT
@@ -1928,7 +1290,7 @@ DTEND:20270206T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/\n\nQuelle: htt
  ps://beelitz.de/events/karneval-in-elsholz/\nZuletzt mit beelitz.de abge
- glichen: 02.12.2026\, 03:45 Uhr
+ glichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/
 END:VEVENT
 BEGIN:VEVENT
@@ -1939,7 +1301,7 @@ DTEND:20270207T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/var/ri-1.l-L1\n
  \nQuelle: https://beelitz.de/events/karneval-in-elsholz/var/ri-1.l-L1\nZ
- uletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ uletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1956,8 +1318,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-19.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-19.l-L1
 END:VEVENT
@@ -1974,7 +1336,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-3.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-3.l-L1
 END:VEVENT
@@ -1992,7 +1354,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-19.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-19.l-L1
 END:VEVENT
@@ -2004,8 +1366,8 @@ DTEND:20270209T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ nitus-beelitz/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-1
  .l-L1
 END:VEVENT
@@ -2017,8 +1379,8 @@ DTEND:20270210T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-2.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ nde-4/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-2.l-L
  1
 END:VEVENT
@@ -2030,7 +1392,7 @@ DTEND:20270211T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/var/ri-2.l-L1\n
  \nQuelle: https://beelitz.de/events/karneval-in-elsholz/var/ri-2.l-L1\nZ
- uletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ uletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/var/ri-2.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2041,7 +1403,7 @@ DTEND:20270212T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/var/ri-3.l-L1\n
  \nQuelle: https://beelitz.de/events/karneval-in-elsholz/var/ri-3.l-L1\nZ
- uletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ uletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/var/ri-3.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2052,7 +1414,7 @@ DTEND:20270213T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/var/ri-4.l-L1\n
  \nQuelle: https://beelitz.de/events/karneval-in-elsholz/var/ri-4.l-L1\nZ
- uletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ uletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/var/ri-4.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2069,8 +1431,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-20.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-20.l-L1
 END:VEVENT
@@ -2083,7 +1445,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-1.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 02.12.2026\, 03:45 Uhr
+ abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-1.l-L1
 END:VEVENT
@@ -2101,7 +1463,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-20.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-20.l-L1
 END:VEVENT
@@ -2119,7 +1481,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-1.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-1.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2136,8 +1498,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-21.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-21.l-L1
 END:VEVENT
@@ -2155,7 +1517,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-21.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-21.l-L1
 END:VEVENT
@@ -2167,10 +1529,27 @@ DTEND:20270224T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-3.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ nde-4/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-3.l-L
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:f2d7e954b13f6b06b8fd3c02323d@beelitz-calendar
+DTSTAMP:19700101T000000Z
+DTSTART:20270228T180000Z
+DTEND:20270228T225900Z
+SUMMARY:Ein Abend mit Henry Hübchen
+DESCRIPTION:Henry Hübchen gehört zu den bekanntesten und beliebtesten C
+ harakterdarstellern Deutschlands. Ob auf der Theaterbühne\, im Kino ode
+ r im Fernsehen – mit seinem unverwechselbaren Humor\, seiner Spielfreu
+ de und seiner authentischen Art begeistert er seit Jahrzehnten sein Publ
+ ikum. Bei diesem besonderen Kulturtalk im Deutschen Haus Beelitz gibt de
+ r vielfach ausgezeichnete Schauspieler persönliche[..]\nhttps://beelitz
+ .de/events/ein-abend-mit-henry-huebchen/\n\nQuelle: https://beelitz.de/e
+ vents/ein-abend-mit-henry-huebchen/\nZuletzt mit beelitz.de abgeglichen:
+  03.12.2026\, 08:33 Uhr
+URL:https://beelitz.de/events/ein-abend-mit-henry-huebchen/
 END:VEVENT
 BEGIN:VEVENT
 UID:b9e09111a0ff2042114d6c3382f2@beelitz-calendar
@@ -2186,8 +1565,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-22.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-22.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-22.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-22.l-L1
 END:VEVENT
@@ -2205,8 +1584,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-3.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.202
- 6\, 03:45 Uhr
+ hilfe-krebs/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.202
+ 6\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  3.l-L1
 END:VEVENT
@@ -2224,7 +1603,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-22.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-22.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-22.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-22.l-L1
 END:VEVENT
@@ -2236,7 +1615,7 @@ DTEND:20270307T160000Z
 SUMMARY:Beelitzer Tanzkaffee
 DESCRIPTION:https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-2.l-L
  1\n\nQuelle: https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-2.l
- -L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ -L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-2.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2253,8 +1632,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-23.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-23.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-23.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-23.l-L1
 END:VEVENT
@@ -2271,7 +1650,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-4.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-4.l-L1
 END:VEVENT
@@ -2289,7 +1668,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-23.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-23.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-23.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-23.l-L1
 END:VEVENT
@@ -2301,8 +1680,8 @@ DTEND:20270309T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-2.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ nitus-beelitz/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-2
  .l-L1
 END:VEVENT
@@ -2314,8 +1693,8 @@ DTEND:20270310T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-4.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ nde-4/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-4.l-L
  1
 END:VEVENT
@@ -2333,8 +1712,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-24.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-24.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-24.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-24.l-L1
 END:VEVENT
@@ -2347,7 +1726,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-2.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-2.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 02.12.2026\, 03:45 Uhr
+ abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-2.l-L1
 END:VEVENT
@@ -2365,7 +1744,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-24.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-24.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-24.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-24.l-L1
 END:VEVENT
@@ -2383,7 +1762,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-2.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-2.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-2.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2400,8 +1779,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-25.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-25.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-25.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-25.l-L1
 END:VEVENT
@@ -2419,7 +1798,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-25.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-25.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-25.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-25.l-L1
 END:VEVENT
@@ -2431,8 +1810,8 @@ DTEND:20270324T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-5.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ nde-4/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-5.l-L
  1
 END:VEVENT
@@ -2444,7 +1823,7 @@ DTEND:20270326
 SUMMARY:Osterfeuer Busendorf
 DESCRIPTION:https://beelitz.de/events/osterfeuer-busendorf-2/\n\nQuelle: 
  https://beelitz.de/events/osterfeuer-busendorf-2/\nZuletzt mit beelitz.d
- e abgeglichen: 02.12.2026\, 03:45 Uhr
+ e abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/osterfeuer-busendorf-2/
 END:VEVENT
 BEGIN:VEVENT
@@ -2461,8 +1840,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-26.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-26.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-26.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-26.l-L1
 END:VEVENT
@@ -2480,7 +1859,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-26.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-26.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-26.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-26.l-L1
 END:VEVENT
@@ -2498,8 +1877,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-27.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-27.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-27.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-27.l-L1
 END:VEVENT
@@ -2517,8 +1896,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-4.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.202
- 6\, 03:45 Uhr
+ hilfe-krebs/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.202
+ 6\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  4.l-L1
 END:VEVENT
@@ -2536,7 +1915,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-27.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-27.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-27.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-27.l-L1
 END:VEVENT
@@ -2548,8 +1927,8 @@ DTEND:20270406T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-3.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ nitus-beelitz/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-3
  .l-L1
 END:VEVENT
@@ -2561,8 +1940,8 @@ DTEND:20270407T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-6.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ nde-4/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-6.l-L
  1
 END:VEVENT
@@ -2580,8 +1959,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-28.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-28.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-28.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-28.l-L1
 END:VEVENT
@@ -2598,7 +1977,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-5.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-5.l-L1
 END:VEVENT
@@ -2616,7 +1995,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-28.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-28.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-28.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-28.l-L1
 END:VEVENT
@@ -2634,7 +2013,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-3.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-3.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-3.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2651,8 +2030,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-29.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-29.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:
- 45 Uhr
+ lde/var/ri-29.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:
+ 33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-29.l-L1
 END:VEVENT
@@ -2665,7 +2044,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-3.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-3.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 02.12.2026\, 03:45 Uhr
+ abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-3.l-L1
 END:VEVENT
@@ -2683,7 +2062,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-29.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-29.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-29.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-29.l-L1
 END:VEVENT
@@ -2695,8 +2074,8 @@ DTEND:20270421T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-7.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ nde-4/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-7.l-L
  1
 END:VEVENT
@@ -2714,8 +2093,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-5.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.202
- 6\, 03:45 Uhr
+ hilfe-krebs/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.202
+ 6\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  5.l-L1
 END:VEVENT
@@ -2727,8 +2106,8 @@ DTEND:20270505T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-8.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ nde-4/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-8.l-L
  1
 END:VEVENT
@@ -2741,7 +2120,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-4.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-4.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 02.12.2026\, 03:45 Uhr
+ abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-4.l-L1
 END:VEVENT
@@ -2758,7 +2137,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-6.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-6.l-L1
 END:VEVENT
@@ -2770,8 +2149,8 @@ DTEND:20270511T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-4.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ nitus-beelitz/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-4
  .l-L1
 END:VEVENT
@@ -2789,7 +2168,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-4.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-4.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-4.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2800,7 +2179,7 @@ DTEND:20270517
 SUMMARY:34. Dorf- und Reiterfest Salzbrunn
 DESCRIPTION:https://beelitz.de/events/34-dorf-und-reiterfest-salzbrunn/\n
  \nQuelle: https://beelitz.de/events/34-dorf-und-reiterfest-salzbrunn/\nZ
- uletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ uletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/34-dorf-und-reiterfest-salzbrunn/
 END:VEVENT
 BEGIN:VEVENT
@@ -2816,8 +2195,8 @@ DESCRIPTION:Die SchlÃ¼mpfe kommen 2027 als Musical auf die FreilichtbÃ
  en Musical âDie SchlÃ¼mpfeâ starten die beliebten blauen Kul
  tfiguren in ganz neue Abenteuer. Karten[..]\nhttps://beelitz.de/events/d
  ie-schluempfe-das-musical/\n\nQuelle: https://beelitz.de/events/die-schl
- uempfe-das-musical/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ uempfe-das-musical/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/die-schluempfe-das-musical/
 END:VEVENT
 BEGIN:VEVENT
@@ -2828,8 +2207,8 @@ DTEND:20270519T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-9.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03
- :45 Uhr
+ nde-4/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08
+ :33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-9.l-L
  1
 END:VEVENT
@@ -2841,8 +2220,8 @@ DTEND:20270602T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-10.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-10.l-
  L1
 END:VEVENT
@@ -2860,8 +2239,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-6.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.202
- 6\, 03:45 Uhr
+ hilfe-krebs/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.202
+ 6\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  6.l-L1
 END:VEVENT
@@ -2878,7 +2257,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-7.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-7.l-L1
 END:VEVENT
@@ -2890,8 +2269,8 @@ DTEND:20270608T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-5.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ nitus-beelitz/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-5
  .l-L1
 END:VEVENT
@@ -2909,7 +2288,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-5.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-5.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-5.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2920,8 +2299,8 @@ DTEND:20270616T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-11.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-11.l-
  L1
 END:VEVENT
@@ -2939,7 +2318,7 @@ DESCRIPTION:Wenn die Gitarrenriffs erklingen und die größten Rockhymnen
  nd bis[..]\nhttps://beelitz.de/events/grosse-kult-nacht-mit-hits-von-que
  en-und-den-rolling-stones/\n\nQuelle: https://beelitz.de/events/grosse-k
  ult-nacht-mit-hits-von-queen-und-den-rolling-stones/\nZuletzt mit beelit
- z.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ z.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/grosse-kult-nacht-mit-hits-von-queen-und-de
  n-rolling-stones/
 END:VEVENT
@@ -2957,8 +2336,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-7.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.202
- 6\, 03:45 Uhr
+ hilfe-krebs/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.202
+ 6\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  7.l-L1
 END:VEVENT
@@ -2976,7 +2355,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-6.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-6.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-6.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2992,7 +2371,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-8.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-8.l-L1
 END:VEVENT
@@ -3004,8 +2383,8 @@ DTEND:20270714T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-12.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-12.l-
  L1
 END:VEVENT
@@ -3017,8 +2396,8 @@ DTEND:20270728T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-13.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-13.l-
  L1
 END:VEVENT
@@ -3036,8 +2415,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-8.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.202
- 6\, 03:45 Uhr
+ hilfe-krebs/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.202
+ 6\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  8.l-L1
 END:VEVENT
@@ -3054,7 +2433,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-9.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ /ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-9.l-L1
 END:VEVENT
@@ -3072,7 +2451,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-7.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-7.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-7.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -3083,7 +2462,7 @@ DTEND:20270822
 SUMMARY:Dorffest Busendorf
 DESCRIPTION:https://beelitz.de/events/dorffest-busendorf-2/\n\nQuelle: ht
  tps://beelitz.de/events/dorffest-busendorf-2/\nZuletzt mit beelitz.de ab
- geglichen: 02.12.2026\, 03:45 Uhr
+ geglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/dorffest-busendorf-2/
 END:VEVENT
 BEGIN:VEVENT
@@ -3100,8 +2479,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-9.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.202
- 6\, 03:45 Uhr
+ hilfe-krebs/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.202
+ 6\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  9.l-L1
 END:VEVENT
@@ -3113,8 +2492,8 @@ DTEND:20270908T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-14.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-14.l-
  L1
 END:VEVENT
@@ -3131,7 +2510,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-10.l-L1\n\nQuelle: h
  ttps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/va
- r/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ r/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-10.l-L1
 END:VEVENT
@@ -3143,8 +2522,8 @@ DTEND:20270914T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-6.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ nitus-beelitz/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-6
  .l-L1
 END:VEVENT
@@ -3162,7 +2541,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-8.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-8.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-8.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -3174,7 +2553,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-5.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-5.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 02.12.2026\, 03:45 Uhr
+ abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-5.l-L1
 END:VEVENT
@@ -3186,8 +2565,8 @@ DTEND:20270922T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-15.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-15.l-
  L1
 END:VEVENT
@@ -3205,8 +2584,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-10.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbs
- thilfe-krebs/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ thilfe-krebs/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  10.l-L1
 END:VEVENT
@@ -3218,8 +2597,8 @@ DTEND:20271006T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-16.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-16.l-
  L1
 END:VEVENT
@@ -3236,7 +2615,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-11.l-L1\n\nQuelle: h
  ttps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/va
- r/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ r/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-11.l-L1
 END:VEVENT
@@ -3248,8 +2627,8 @@ DTEND:20271012T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-7.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ nitus-beelitz/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-7
  .l-L1
 END:VEVENT
@@ -3267,7 +2646,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-9.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-9.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-9.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -3278,7 +2657,7 @@ DTEND:20271016
 SUMMARY:54. PRS HAVELLANDRALLYE "Durch den Fläming"
 DESCRIPTION:https://beelitz.de/events/54-prs-havellandrallye-durch-den-fl
  aeming/\n\nQuelle: https://beelitz.de/events/54-prs-havellandrallye-durc
- h-den-flaeming/\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 03:45 
+ h-den-flaeming/\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 08:33 
  Uhr
 URL:https://beelitz.de/events/54-prs-havellandrallye-durch-den-flaeming/
 END:VEVENT
@@ -3291,7 +2670,7 @@ SUMMARY:54. PRS HAVELLANDRALLYE "Durch den Fläming"
 DESCRIPTION:https://beelitz.de/events/54-prs-havellandrallye-durch-den-fl
  aeming/var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events/54-prs-havella
  ndrallye-durch-den-flaeming/var/ri-1.l-L1\nZuletzt mit beelitz.de abgegl
- ichen: 02.12.2026\, 03:45 Uhr
+ ichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/54-prs-havellandrallye-durch-den-flaeming/v
  ar/ri-1.l-L1
 END:VEVENT
@@ -3304,7 +2683,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-6.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-6.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 02.12.2026\, 03:45 Uhr
+ abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-6.l-L1
 END:VEVENT
@@ -3316,8 +2695,8 @@ DTEND:20271020T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-17.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-17.l-
  L1
 END:VEVENT
@@ -3335,8 +2714,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-11.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbs
- thilfe-krebs/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ thilfe-krebs/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  11.l-L1
 END:VEVENT
@@ -3348,8 +2727,8 @@ DTEND:20271103T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-18.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-18.l-
  L1
 END:VEVENT
@@ -3361,8 +2740,8 @@ DTEND:20271109T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-8.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ nitus-beelitz/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-8
  .l-L1
 END:VEVENT
@@ -3380,7 +2759,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-10.l-L1\n\nQuelle: htt
  ps://beelitz.de/events/fichtenwalder-helfen-2/var/ri-10.l-L1\nZuletzt mi
- t beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ t beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-10.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -3392,7 +2771,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-7.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-7.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 02.12.2026\, 03:45 Uhr
+ abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-7.l-L1
 END:VEVENT
@@ -3404,8 +2783,8 @@ DTEND:20271117T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-19.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-19.l-
  L1
 END:VEVENT
@@ -3417,8 +2796,8 @@ DTEND:20271201T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-20.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-20.l-
  L1
 END:VEVENT
@@ -3436,8 +2815,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-12.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbs
- thilfe-krebs/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ thilfe-krebs/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  12.l-L1
 END:VEVENT
@@ -3455,7 +2834,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-11.l-L1\n\nQuelle: htt
  ps://beelitz.de/events/fichtenwalder-helfen-2/var/ri-11.l-L1\nZuletzt mi
- t beelitz.de abgeglichen: 02.12.2026\, 03:45 Uhr
+ t beelitz.de abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-11.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -3466,7 +2845,7 @@ DTEND:20271212
 SUMMARY:Lichterglanz Busendorf
 DESCRIPTION:https://beelitz.de/events/lichterglanz-busendorf/\n\nQuelle: 
  https://beelitz.de/events/lichterglanz-busendorf/\nZuletzt mit beelitz.d
- e abgeglichen: 02.12.2026\, 03:45 Uhr
+ e abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/lichterglanz-busendorf/
 END:VEVENT
 BEGIN:VEVENT
@@ -3478,7 +2857,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-8.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-8.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 02.12.2026\, 03:45 Uhr
+ abgeglichen: 03.12.2026\, 08:33 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-8.l-L1
 END:VEVENT
@@ -3490,8 +2869,8 @@ DTEND:20271214T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-9.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2
- 026\, 03:45 Uhr
+ nitus-beelitz/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2
+ 026\, 08:33 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-9
  .l-L1
 END:VEVENT
@@ -3503,8 +2882,8 @@ DTEND:20271215T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-21.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 02.12.2026\, 
- 03:45 Uhr
+ rnde-4/var/ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 03.12.2026\, 
+ 08:33 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-21.l-
  L1
 END:VEVENT
