@@ -28,42 +28,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7f7682dd67bbf170614e140ae41e@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261207T090000Z
-DTEND:20261207T225900Z
-SUMMARY:Treffen der Gesundheitsbuddys in Fichtenwalde
-DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
- igen Leben unterstützen: Darum geht es den Gesundheitsbuddys\, die ehre
- namtlich mit Seniorinnen und Senioren trainieren. Im Fichtenwalder Hans-
- Grade-Haus trainieren sie montags für eine Stunde jeweils um 10\, 11 un
- d 12 Uhr. Zum Kennenlernen wird eine kostenlose Probestunde angeboten. D
- ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
- nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-10.l-L1\n\nQuel
- le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
-URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
- de/var/ri-10.l-L1
-END:VEVENT
-BEGIN:VEVENT
-UID:e439e2397125294849156ff52c78@beelitz-calendar
-DTSTAMP:19700101T000000Z
-DTSTART:20261207T140000Z
-DTEND:20261207T225900Z
-SUMMARY:Treffen der Frauenselbsthilfe Krebs
-DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
- sten Bundesverbände für Krebs-Selbsthilfe in Deutschland. Sie unterst
- ützt alle Krebspatienten und deren Angehörige kostenfrei und unverbind
- lich. In unseren Selbsthilfegruppen findest Du Austausch\, Verständnis 
- und gegenseitige Unterstützung und ganz besonders Lebensfreude im Mitte
- lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
- s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/\n\
- nQuelle: https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
-URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/
-END:VEVENT
-BEGIN:VEVENT
 UID:09f796bd6996b269b5adc1d12563@beelitz-calendar
 DTSTAMP:19700101T000000Z
 DTSTART:20261208T090000Z
@@ -76,7 +40,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-1.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-1.l-L1
 END:VEVENT
@@ -94,7 +58,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-10.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-10.l-L1
 END:VEVENT
@@ -112,7 +76,7 @@ DESCRIPTION:Neue Termine für 2026 der SHG „Tinnitus“ Beelitz Clubrau
  ngen bei Jürgen Wolf Tel. 0176-57658430\nhttps://beelitz.de/events/selb
  sthilfegruppe-tinnitus/var/ri-5.l-L1\n\nQuelle: https://beelitz.de/event
  s/selbsthilfegruppe-tinnitus/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeg
- lichen: 07.12.2026\, 09:23 Uhr
+ lichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus/var/ri-5.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -129,7 +93,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
  18. Februar\, 18. März\, 15. April\, 13. Mai\, [..]\nhttps://beelitz.de
  /events/fichtenwalder-helfen/var/ri-12.l-L1\n\nQuelle: https://beelitz.d
  e/events/fichtenwalder-helfen/var/ri-12.l-L1\nZuletzt mit beelitz.de abg
- eglichen: 07.12.2026\, 09:23 Uhr
+ eglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen/var/ri-12.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -141,7 +105,7 @@ SUMMARY:Fichtenwalder Ausflugsfahrt zum Weihnachtsmarkt in Celle
 DESCRIPTION:https://beelitz.de/events/fichtenwalder-ausflugsfahrt-zum-wei
  hnachtsmarkt-in-celle/\n\nQuelle: https://beelitz.de/events/fichtenwalde
  r-ausflugsfahrt-zum-weihnachtsmarkt-in-celle/\nZuletzt mit beelitz.de ab
- geglichen: 07.12.2026\, 09:23 Uhr
+ geglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-ausflugsfahrt-zum-weihnachtsm
  arkt-in-celle/
 END:VEVENT
@@ -158,7 +122,7 @@ DESCRIPTION:Der Heilstätter Weihnachtsmarkt lädt am 12. und 13. Dezembe
   der Weihnachtsmann nicht fehlen\, der für viele unvergessliche Momente
   und strahlende Gesichter sorgen[..]\nhttps://beelitz.de/events/heilstae
  tter-weihnachtsmarkt/\n\nQuelle: https://beelitz.de/events/heilstaetter-
- weihnachtsmarkt/\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23
+ weihnachtsmarkt/\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08
   Uhr
 URL:https://beelitz.de/events/heilstaetter-weihnachtsmarkt/
 END:VEVENT
@@ -170,7 +134,7 @@ DTEND:20261212T225900Z
 SUMMARY:Lichterglanz in Busendorf
 DESCRIPTION:https://beelitz.de/events/lichterglanz-in-busendorf-4/\n\nQue
  lle: https://beelitz.de/events/lichterglanz-in-busendorf-4/\nZuletzt mit
-  beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+  beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterglanz-in-busendorf-4/
 END:VEVENT
 BEGIN:VEVENT
@@ -187,7 +151,7 @@ DESCRIPTION:Charles Brauer & Uschi Brüning mit Jazztrio Manfred Krugs ei
  legende und genialer Hörbuchsprecher\, liest Weihnachtliches in[..]\nht
  tps://beelitz.de/events/weihnachtliche-erinnerungen-an-manfred-krug-2026
  /\n\nQuelle: https://beelitz.de/events/weihnachtliche-erinnerungen-an-ma
- nfred-krug-2026/\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23
+ nfred-krug-2026/\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08
   Uhr
 URL:https://beelitz.de/events/weihnachtliche-erinnerungen-an-manfred-krug
  -2026/
@@ -206,7 +170,7 @@ DESCRIPTION:Der Heilstätter Weihnachtsmarkt lädt am 12. und 13. Dezembe
   und strahlende Gesichter sorgen[..]\nhttps://beelitz.de/events/heilstae
  tter-weihnachtsmarkt/var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events/
  heilstaetter-weihnachtsmarkt/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeg
- lichen: 07.12.2026\, 09:23 Uhr
+ lichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/heilstaetter-weihnachtsmarkt/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -223,8 +187,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-11.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-11.l-L1
 END:VEVENT
@@ -238,7 +202,7 @@ SUMMARY:Veranstaltungen der Verkehrswacht 2026
 DESCRIPTION:https://beelitz.de/events/veranstaltungen-der-verkehrswacht-2
  026/var/ri-8.l-L1\n\nQuelle: https://beelitz.de/events/veranstaltungen-d
  er-verkehrswacht-2026/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen:
-  07.12.2026\, 09:23 Uhr
+  08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/veranstaltungen-der-verkehrswacht-2026/var/
  ri-8.l-L1
 END:VEVENT
@@ -255,7 +219,7 @@ DESCRIPTION:Der Beelitzer Heimatverein lädt zum Adventsrundgang. Start i
  ie Mitglieder vor: Märkte in Beelitz\, die Elektrifizierung der Stadt\,
   [..]\nhttps://beelitz.de/events/adventsrundgang-des-heimatvereins/\n\nQ
  uelle: https://beelitz.de/events/adventsrundgang-des-heimatvereins/\nZul
- etzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ etzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/adventsrundgang-des-heimatvereins/
 END:VEVENT
 BEGIN:VEVENT
@@ -272,7 +236,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-11.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-11.l-L1
 END:VEVENT
@@ -289,8 +253,8 @@ DESCRIPTION:MOBILES PLAUDERCAFÉ Lust auf nette Gespräche und eine gemü
  0–16:30 Uhr RENEFAN ServiceLeben am Wasserturm\, Blauer Ring 2 Weitere
   Termine und Ortsteile werden fortlaufend ergänzt.[..]\nhttps://beelitz
  .de/events/mobiles-plaudercafe/\n\nQuelle: https://beelitz.de/events/mob
- iles-plaudercafe/\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:2
- 3 Uhr
+ iles-plaudercafe/\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:0
+ 8 Uhr
 URL:https://beelitz.de/events/mobiles-plaudercafe/
 END:VEVENT
 BEGIN:VEVENT
@@ -306,7 +270,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/\n\nQuelle: https://
  beelitz.de/events/lichterzauber-beelitz-2026/\nZuletzt mit beelitz.de ab
- geglichen: 07.12.2026\, 09:23 Uhr
+ geglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/
 END:VEVENT
 BEGIN:VEVENT
@@ -318,7 +282,7 @@ SUMMARY:Fichtenwalder Ausflugsfahrt zum Weihnachtsmarkt in Celle
 DESCRIPTION:https://beelitz.de/events/fichtenwalder-ausflugsfahrt-zum-wei
  hnachtsmarkt-in-celle/var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events
  /fichtenwalder-ausflugsfahrt-zum-weihnachtsmarkt-in-celle/var/ri-1.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-ausflugsfahrt-zum-weihnachtsm
  arkt-in-celle/var/ri-1.l-L1
 END:VEVENT
@@ -332,7 +296,7 @@ DESCRIPTION:Die Weihnachtsgala mit Andrea und Wilfried Peetz auf dem Jako
  bs-Hof in Beelitz. Karten für 15 Euro gibt es vor Ort und in der Touris
  t-Info Beelitz.\nhttps://beelitz.de/events/weihnachten-faengt-im-herzen-
  an/\n\nQuelle: https://beelitz.de/events/weihnachten-faengt-im-herzen-an
- /\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/weihnachten-faengt-im-herzen-an/
 END:VEVENT
 BEGIN:VEVENT
@@ -348,7 +312,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-1.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-1.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -359,8 +323,8 @@ DTEND:20261219T225900Z
 SUMMARY:Weihnachtskonzert in der Dorfkirche Wittbrietzen
 DESCRIPTION:https://beelitz.de/events/weihnachtskonzert-in-der-dorfkirche
  -wittbrietzen/\n\nQuelle: https://beelitz.de/events/weihnachtskonzert-in
- -der-dorfkirche-wittbrietzen/\nZuletzt mit beelitz.de abgeglichen: 07.12
- .2026\, 09:23 Uhr
+ -der-dorfkirche-wittbrietzen/\nZuletzt mit beelitz.de abgeglichen: 08.12
+ .2026\, 03:08 Uhr
 URL:https://beelitz.de/events/weihnachtskonzert-in-der-dorfkirche-wittbri
  etzen/
 END:VEVENT
@@ -378,7 +342,7 @@ DESCRIPTION:Weihnachtsmarkt an der Beelitzer Bockwindmühle 2026 Traditio
  r Festliche Bläserstücke mit[..]\nhttps://beelitz.de/events/weihnachts
  markt-an-der-beelitzer-bockwindmuehle-2026/\n\nQuelle: https://beelitz.d
  e/events/weihnachtsmarkt-an-der-beelitzer-bockwindmuehle-2026/\nZuletzt 
- mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/weihnachtsmarkt-an-der-beelitzer-bockwindmu
  ehle-2026/
 END:VEVENT
@@ -390,7 +354,7 @@ DTEND:20261220T160000Z
 SUMMARY:Glühweinparty im Café "Alte Wache"
 DESCRIPTION:https://beelitz.de/events/gluehweinparty-im-cafe-alte-wache/\
  n\nQuelle: https://beelitz.de/events/gluehweinparty-im-cafe-alte-wache/\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/gluehweinparty-im-cafe-alte-wache/
 END:VEVENT
 BEGIN:VEVENT
@@ -406,7 +370,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-2.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-2.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-2.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -423,8 +387,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-12.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-12.l-L1
 END:VEVENT
@@ -441,7 +405,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-3.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-3.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-3.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -458,7 +422,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-12.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-12.l-L1
 END:VEVENT
@@ -475,7 +439,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-4.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-4.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-4.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -491,7 +455,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-5.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-5.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-5.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -503,7 +467,7 @@ SUMMARY:Veranstaltung auf den Jakobs-Höfen
 DESCRIPTION:﻿﻿\nhttps://beelitz.de/events/veranstaltung-auf-den-jakob
  s-hoefen/var/ri-8.l-L1\n\nQuelle: https://beelitz.de/events/veranstaltun
  g-auf-den-jakobs-hoefen/var/ri-8.l-L1\nZuletzt mit beelitz.de abgegliche
- n: 07.12.2026\, 09:23 Uhr
+ n: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/veranstaltung-auf-den-jakobs-hoefen/var/ri-
  8.l-L1
 END:VEVENT
@@ -520,7 +484,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-6.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-6.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-6.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -532,7 +496,7 @@ SUMMARY:Veranstaltung auf den Jakobs-Höfen
 DESCRIPTION:﻿﻿\nhttps://beelitz.de/events/veranstaltung-auf-den-jakob
  s-hoefen/var/ri-9.l-L1\n\nQuelle: https://beelitz.de/events/veranstaltun
  g-auf-den-jakobs-hoefen/var/ri-9.l-L1\nZuletzt mit beelitz.de abgegliche
- n: 07.12.2026\, 09:23 Uhr
+ n: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/veranstaltung-auf-den-jakobs-hoefen/var/ri-
  9.l-L1
 END:VEVENT
@@ -549,7 +513,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-7.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-7.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-7.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -565,7 +529,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-8.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-8.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-8.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -582,8 +546,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-13.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-13.l-L1
 END:VEVENT
@@ -600,7 +564,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-9.l-L1\n\nQue
  lle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-9.l-L1\
- nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-9.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -617,7 +581,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-13.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-13.l-L1
 END:VEVENT
@@ -634,7 +598,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-10.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-10.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-10.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -650,7 +614,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-11.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-11.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-11.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -666,7 +630,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-12.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-12.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-12.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -682,7 +646,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-13.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-13.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-13.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -698,7 +662,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-14.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-14.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-14.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -715,8 +679,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-14.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-14.l-L1
 END:VEVENT
@@ -734,8 +698,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-1.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.202
- 6\, 09:23 Uhr
+ hilfe-krebs/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.202
+ 6\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  1.l-L1
 END:VEVENT
@@ -753,7 +717,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-14.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-14.l-L1
 END:VEVENT
@@ -770,8 +734,8 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
  ionen zur Lösung abzuholen? Zu folgenden Themen beantworten Ihre Fragen
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/\n\nQuelle: https://beelitz.d
- e/events/fichtenwalder-helfen-2/\nZuletzt mit beelitz.de abgeglichen: 07
- .12.2026\, 09:23 Uhr
+ e/events/fichtenwalder-helfen-2/\nZuletzt mit beelitz.de abgeglichen: 08
+ .12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/
 END:VEVENT
 BEGIN:VEVENT
@@ -787,7 +751,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-15.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-15.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-15.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -803,7 +767,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-16.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-16.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-16.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -814,7 +778,7 @@ DTEND:20270108T225900Z
 SUMMARY:Fastnachten in Buchholz
 DESCRIPTION:https://beelitz.de/events/fastnachten-in-buchholz/\n\nQuelle:
   https://beelitz.de/events/fastnachten-in-buchholz/\nZuletzt mit beelitz
- .de abgeglichen: 07.12.2026\, 09:23 Uhr
+ .de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fastnachten-in-buchholz/
 END:VEVENT
 BEGIN:VEVENT
@@ -830,7 +794,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-17.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-17.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-17.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -841,7 +805,7 @@ DTEND:20270109T225900Z
 SUMMARY:Fastnachten in Buchholz
 DESCRIPTION:https://beelitz.de/events/fastnachten-in-buchholz/var/ri-1.l-
  L1\n\nQuelle: https://beelitz.de/events/fastnachten-in-buchholz/var/ri-1
- .l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ .l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fastnachten-in-buchholz/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -857,7 +821,7 @@ DESCRIPTION:Beim Beelitzer Lichterzauber verwandelt sich der Stadtpark ab
  Elsa sind dazu jeden Abend im Park unterwegs\, werden mit Kindern[..]\nh
  ttps://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-18.l-L1\n\nQu
  elle: https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-18.l-L
- 1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ 1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterzauber-beelitz-2026/var/ri-18.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -874,8 +838,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-15.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-15.l-L1
 END:VEVENT
@@ -892,7 +856,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-2.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-2.l-L1
 END:VEVENT
@@ -910,7 +874,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-15.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-15.l-L1
 END:VEVENT
@@ -922,7 +886,7 @@ DTEND:20270112T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  \n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz
- /\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
 END:VEVENT
 BEGIN:VEVENT
@@ -933,7 +897,7 @@ DTEND:20270113T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/\n\n
  Quelle: https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/\nZulet
- zt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ zt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/
 END:VEVENT
 BEGIN:VEVENT
@@ -944,7 +908,7 @@ DTEND:20270117
 SUMMARY:Fastnachten in Wittbrietzen
 DESCRIPTION:https://beelitz.de/events/fastnachten-in-wittbrietzen-4/\n\nQ
  uelle: https://beelitz.de/events/fastnachten-in-wittbrietzen-4/\nZuletzt
-  mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+  mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fastnachten-in-wittbrietzen-4/
 END:VEVENT
 BEGIN:VEVENT
@@ -960,7 +924,7 @@ DESCRIPTION:s wird ein Abend mit einer unverwechselbaren Stimme\, berühr
  ler Musikgeschichte geschrieben hat\, verspricht ein Konzerterlebnis\, d
  as[..]\nhttps://beelitz.de/events/dirk-michaelis-im-deutschen-haus/\n\nQ
  uelle: https://beelitz.de/events/dirk-michaelis-im-deutschen-haus/\nZule
- tzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ tzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/dirk-michaelis-im-deutschen-haus/
 END:VEVENT
 BEGIN:VEVENT
@@ -977,8 +941,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-16.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-16.l-L1
 END:VEVENT
@@ -990,8 +954,8 @@ DTEND:20270118T225900Z
 SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/\n\nQuelle: https://beelitz.de/events/sicher-mobil-veranstaltu
- ng-der-verkehrswacht/\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ ng-der-verkehrswacht/\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/
 END:VEVENT
@@ -1009,7 +973,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-16.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-16.l-L1
 END:VEVENT
@@ -1021,7 +985,7 @@ DTEND:20270123T170000Z
 SUMMARY:Wittbrietzener Kinder-Fastnachten
 DESCRIPTION:https://beelitz.de/events/wittbrietzener-kinder-fastnachten-3
  /\n\nQuelle: https://beelitz.de/events/wittbrietzener-kinder-fastnachten
- -3/\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ -3/\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/wittbrietzener-kinder-fastnachten-3/
 END:VEVENT
 BEGIN:VEVENT
@@ -1037,7 +1001,7 @@ DESCRIPTION:WOLOSODON – eine Reise durch das (Klang-) Universum Drei Mu
  gt. Im Anschluss an das Konzert sind alle[..]\nhttps://beelitz.de/events
  /arche-kultur-praesentiert-full-moon-drumming/\n\nQuelle: https://beelit
  z.de/events/arche-kultur-praesentiert-full-moon-drumming/\nZuletzt mit b
- eelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ eelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/arche-kultur-praesentiert-full-moon-drummin
  g/
 END:VEVENT
@@ -1049,7 +1013,7 @@ DTEND:20270124T160000Z
 SUMMARY:Beelitzer Tanzkaffee
 DESCRIPTION:https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-1.l-L
  1\n\nQuelle: https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-1.l
- -L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ -L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1066,8 +1030,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-17.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-17.l-L1
 END:VEVENT
@@ -1085,7 +1049,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-17.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-17.l-L1
 END:VEVENT
@@ -1097,8 +1061,8 @@ DTEND:20270127T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-1.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ nde-4/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-1.l-L
  1
 END:VEVENT
@@ -1116,8 +1080,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-18.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-18.l-L1
 END:VEVENT
@@ -1135,8 +1099,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-2.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.202
- 6\, 09:23 Uhr
+ hilfe-krebs/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.202
+ 6\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  2.l-L1
 END:VEVENT
@@ -1154,7 +1118,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-18.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-18.l-L1
 END:VEVENT
@@ -1166,7 +1130,7 @@ DTEND:20270206T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/\n\nQuelle: htt
  ps://beelitz.de/events/karneval-in-elsholz/\nZuletzt mit beelitz.de abge
- glichen: 07.12.2026\, 09:23 Uhr
+ glichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/
 END:VEVENT
 BEGIN:VEVENT
@@ -1177,7 +1141,7 @@ DTEND:20270207T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/var/ri-1.l-L1\n
  \nQuelle: https://beelitz.de/events/karneval-in-elsholz/var/ri-1.l-L1\nZ
- uletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ uletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1194,8 +1158,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-19.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-19.l-L1
 END:VEVENT
@@ -1212,7 +1176,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-3.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-3.l-L1
 END:VEVENT
@@ -1230,7 +1194,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-19.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-19.l-L1
 END:VEVENT
@@ -1242,8 +1206,8 @@ DTEND:20270209T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ nitus-beelitz/var/ri-1.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-1
  .l-L1
 END:VEVENT
@@ -1255,8 +1219,8 @@ DTEND:20270210T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-2.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ nde-4/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-2.l-L
  1
 END:VEVENT
@@ -1268,7 +1232,7 @@ DTEND:20270211T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/var/ri-2.l-L1\n
  \nQuelle: https://beelitz.de/events/karneval-in-elsholz/var/ri-2.l-L1\nZ
- uletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ uletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/var/ri-2.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1279,7 +1243,7 @@ DTEND:20270212T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/var/ri-3.l-L1\n
  \nQuelle: https://beelitz.de/events/karneval-in-elsholz/var/ri-3.l-L1\nZ
- uletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ uletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/var/ri-3.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1290,7 +1254,7 @@ DTEND:20270213T225900Z
 SUMMARY:Karneval in Elsholz
 DESCRIPTION:https://beelitz.de/events/karneval-in-elsholz/var/ri-4.l-L1\n
  \nQuelle: https://beelitz.de/events/karneval-in-elsholz/var/ri-4.l-L1\nZ
- uletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ uletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/karneval-in-elsholz/var/ri-4.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1307,8 +1271,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-20.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-20.l-L1
 END:VEVENT
@@ -1321,7 +1285,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-1.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 07.12.2026\, 09:23 Uhr
+ abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-1.l-L1
 END:VEVENT
@@ -1339,7 +1303,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-20.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-20.l-L1
 END:VEVENT
@@ -1357,7 +1321,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-1.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-1.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-1.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1374,8 +1338,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-21.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-21.l-L1
 END:VEVENT
@@ -1393,7 +1357,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-21.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-21.l-L1
 END:VEVENT
@@ -1405,8 +1369,8 @@ DTEND:20270224T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-3.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ nde-4/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-3.l-L
  1
 END:VEVENT
@@ -1424,7 +1388,7 @@ DESCRIPTION:Henry Hübchen gehört zu den bekanntesten und beliebtesten C
  r vielfach ausgezeichnete Schauspieler persönliche[..]\nhttps://beelitz
  .de/events/ein-abend-mit-henry-huebchen/\n\nQuelle: https://beelitz.de/e
  vents/ein-abend-mit-henry-huebchen/\nZuletzt mit beelitz.de abgeglichen:
-  07.12.2026\, 09:23 Uhr
+  08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/ein-abend-mit-henry-huebchen/
 END:VEVENT
 BEGIN:VEVENT
@@ -1441,8 +1405,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-22.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-22.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-22.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-22.l-L1
 END:VEVENT
@@ -1460,8 +1424,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-3.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.202
- 6\, 09:23 Uhr
+ hilfe-krebs/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.202
+ 6\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  3.l-L1
 END:VEVENT
@@ -1479,7 +1443,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-22.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-22.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-22.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-22.l-L1
 END:VEVENT
@@ -1491,7 +1455,7 @@ DTEND:20270307T160000Z
 SUMMARY:Beelitzer Tanzkaffee
 DESCRIPTION:https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-2.l-L
  1\n\nQuelle: https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-2.l
- -L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ -L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/beelitzer-tanzkaffee-5/var/ri-2.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1508,8 +1472,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-23.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-23.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-23.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-23.l-L1
 END:VEVENT
@@ -1526,7 +1490,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-4.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-4.l-L1
 END:VEVENT
@@ -1544,7 +1508,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-23.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-23.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-23.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-23.l-L1
 END:VEVENT
@@ -1556,8 +1520,8 @@ DTEND:20270309T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-2.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ nitus-beelitz/var/ri-2.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-2
  .l-L1
 END:VEVENT
@@ -1569,8 +1533,8 @@ DTEND:20270310T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-4.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ nde-4/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-4.l-L
  1
 END:VEVENT
@@ -1588,8 +1552,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-24.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-24.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-24.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-24.l-L1
 END:VEVENT
@@ -1602,7 +1566,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-2.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-2.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 07.12.2026\, 09:23 Uhr
+ abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-2.l-L1
 END:VEVENT
@@ -1620,7 +1584,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-24.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-24.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-24.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-24.l-L1
 END:VEVENT
@@ -1638,7 +1602,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-2.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-2.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-2.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1655,8 +1619,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-25.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-25.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-25.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-25.l-L1
 END:VEVENT
@@ -1674,7 +1638,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-25.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-25.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-25.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-25.l-L1
 END:VEVENT
@@ -1686,8 +1650,8 @@ DTEND:20270324T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-5.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ nde-4/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-5.l-L
  1
 END:VEVENT
@@ -1699,7 +1663,7 @@ DTEND:20270326
 SUMMARY:Osterfeuer Busendorf
 DESCRIPTION:https://beelitz.de/events/osterfeuer-busendorf-2/\n\nQuelle: 
  https://beelitz.de/events/osterfeuer-busendorf-2/\nZuletzt mit beelitz.d
- e abgeglichen: 07.12.2026\, 09:23 Uhr
+ e abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/osterfeuer-busendorf-2/
 END:VEVENT
 BEGIN:VEVENT
@@ -1716,8 +1680,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-26.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-26.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-26.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-26.l-L1
 END:VEVENT
@@ -1735,7 +1699,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-26.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-26.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-26.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-26.l-L1
 END:VEVENT
@@ -1753,8 +1717,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-27.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-27.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-27.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-27.l-L1
 END:VEVENT
@@ -1772,8 +1736,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-4.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.202
- 6\, 09:23 Uhr
+ hilfe-krebs/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.202
+ 6\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  4.l-L1
 END:VEVENT
@@ -1791,7 +1755,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-27.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-27.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-27.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-27.l-L1
 END:VEVENT
@@ -1803,8 +1767,8 @@ DTEND:20270406T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-3.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ nitus-beelitz/var/ri-3.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-3
  .l-L1
 END:VEVENT
@@ -1816,8 +1780,8 @@ DTEND:20270407T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-6.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ nde-4/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-6.l-L
  1
 END:VEVENT
@@ -1835,8 +1799,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-28.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-28.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-28.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-28.l-L1
 END:VEVENT
@@ -1853,7 +1817,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-5.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-5.l-L1
 END:VEVENT
@@ -1871,7 +1835,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-28.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-28.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-28.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-28.l-L1
 END:VEVENT
@@ -1889,7 +1853,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-3.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-3.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-3.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -1906,8 +1870,8 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  ie Gesundheitsbuddys suchen auch Personen\, [..]\nhttps://beelitz.de/eve
  nts/treffen-der-gesundheitsbuddys-in-fichtenwalde/var/ri-29.l-L1\n\nQuel
  le: https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwa
- lde/var/ri-29.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:
- 23 Uhr
+ lde/var/ri-29.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:
+ 08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-fichtenwal
  de/var/ri-29.l-L1
 END:VEVENT
@@ -1920,7 +1884,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-3.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-3.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 07.12.2026\, 09:23 Uhr
+ abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-3.l-L1
 END:VEVENT
@@ -1938,7 +1902,7 @@ DESCRIPTION:Beweglichkeit im Alter erhalten und Menschen beim eigenständ
  s suchen auch Personen\, die Freude an Bewegung[..]\nhttps://beelitz.de/
  events/treffen-der-gesundheitsbuddys-in-beelitz/var/ri-29.l-L1\n\nQuelle
  : https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/var
- /ri-29.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-29.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-gesundheitsbuddys-in-beelitz/va
  r/ri-29.l-L1
 END:VEVENT
@@ -1950,8 +1914,8 @@ DTEND:20270421T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-7.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ nde-4/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-7.l-L
  1
 END:VEVENT
@@ -1969,8 +1933,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-5.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.202
- 6\, 09:23 Uhr
+ hilfe-krebs/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.202
+ 6\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  5.l-L1
 END:VEVENT
@@ -1982,8 +1946,8 @@ DTEND:20270505T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-8.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ nde-4/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-8.l-L
  1
 END:VEVENT
@@ -1996,7 +1960,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-4.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-4.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 07.12.2026\, 09:23 Uhr
+ abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-4.l-L1
 END:VEVENT
@@ -2013,7 +1977,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-6.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-6.l-L1
 END:VEVENT
@@ -2025,8 +1989,8 @@ DTEND:20270511T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-4.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ nitus-beelitz/var/ri-4.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-4
  .l-L1
 END:VEVENT
@@ -2044,7 +2008,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-4.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-4.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-4.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2055,7 +2019,7 @@ DTEND:20270517
 SUMMARY:34. Dorf- und Reiterfest Salzbrunn
 DESCRIPTION:https://beelitz.de/events/34-dorf-und-reiterfest-salzbrunn/\n
  \nQuelle: https://beelitz.de/events/34-dorf-und-reiterfest-salzbrunn/\nZ
- uletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ uletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/34-dorf-und-reiterfest-salzbrunn/
 END:VEVENT
 BEGIN:VEVENT
@@ -2071,8 +2035,8 @@ DESCRIPTION:Die SchlÃ¼mpfe kommen 2027 als Musical auf die FreilichtbÃ
  en Musical âDie SchlÃ¼mpfeâ starten die beliebten blauen Kul
  tfiguren in ganz neue Abenteuer. Karten[..]\nhttps://beelitz.de/events/d
  ie-schluempfe-das-musical/\n\nQuelle: https://beelitz.de/events/die-schl
- uempfe-das-musical/\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ uempfe-das-musical/\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/die-schluempfe-das-musical/
 END:VEVENT
 BEGIN:VEVENT
@@ -2083,8 +2047,8 @@ DTEND:20270519T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-9.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-trauer
- nde-4/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09
- :23 Uhr
+ nde-4/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03
+ :08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-9.l-L
  1
 END:VEVENT
@@ -2096,8 +2060,8 @@ DTEND:20270602T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-10.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-10.l-
  L1
 END:VEVENT
@@ -2115,8 +2079,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-6.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.202
- 6\, 09:23 Uhr
+ hilfe-krebs/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.202
+ 6\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  6.l-L1
 END:VEVENT
@@ -2133,7 +2097,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-7.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-7.l-L1
 END:VEVENT
@@ -2145,8 +2109,8 @@ DTEND:20270608T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-5.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ nitus-beelitz/var/ri-5.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-5
  .l-L1
 END:VEVENT
@@ -2164,7 +2128,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-5.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-5.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-5.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2175,8 +2139,8 @@ DTEND:20270616T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-11.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-11.l-
  L1
 END:VEVENT
@@ -2194,7 +2158,7 @@ DESCRIPTION:Wenn die Gitarrenriffs erklingen und die größten Rockhymnen
  nd bis[..]\nhttps://beelitz.de/events/grosse-kult-nacht-mit-hits-von-que
  en-und-den-rolling-stones/\n\nQuelle: https://beelitz.de/events/grosse-k
  ult-nacht-mit-hits-von-queen-und-den-rolling-stones/\nZuletzt mit beelit
- z.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ z.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/grosse-kult-nacht-mit-hits-von-queen-und-de
  n-rolling-stones/
 END:VEVENT
@@ -2212,8 +2176,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-7.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.202
- 6\, 09:23 Uhr
+ hilfe-krebs/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.202
+ 6\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  7.l-L1
 END:VEVENT
@@ -2231,7 +2195,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-6.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-6.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-6.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2247,7 +2211,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-8.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-8.l-L1
 END:VEVENT
@@ -2259,8 +2223,8 @@ DTEND:20270714T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-12.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-12.l-
  L1
 END:VEVENT
@@ -2272,8 +2236,8 @@ DTEND:20270728T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-13.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-13.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-13.l-
  L1
 END:VEVENT
@@ -2291,8 +2255,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-8.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.202
- 6\, 09:23 Uhr
+ hilfe-krebs/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.202
+ 6\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  8.l-L1
 END:VEVENT
@@ -2309,7 +2273,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-9.l-L1\n\nQuelle: ht
  tps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/var
- /ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ /ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-9.l-L1
 END:VEVENT
@@ -2327,7 +2291,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-7.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-7.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-7.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2338,7 +2302,7 @@ DTEND:20270822
 SUMMARY:Dorffest Busendorf
 DESCRIPTION:https://beelitz.de/events/dorffest-busendorf-2/\n\nQuelle: ht
  tps://beelitz.de/events/dorffest-busendorf-2/\nZuletzt mit beelitz.de ab
- geglichen: 07.12.2026\, 09:23 Uhr
+ geglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/dorffest-busendorf-2/
 END:VEVENT
 BEGIN:VEVENT
@@ -2355,8 +2319,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-9.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbst
- hilfe-krebs/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.202
- 6\, 09:23 Uhr
+ hilfe-krebs/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.202
+ 6\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  9.l-L1
 END:VEVENT
@@ -2368,8 +2332,8 @@ DTEND:20270908T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-14.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-14.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-14.l-
  L1
 END:VEVENT
@@ -2386,7 +2350,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-10.l-L1\n\nQuelle: h
  ttps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/va
- r/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ r/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-10.l-L1
 END:VEVENT
@@ -2398,8 +2362,8 @@ DTEND:20270914T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-6.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ nitus-beelitz/var/ri-6.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-6
  .l-L1
 END:VEVENT
@@ -2417,7 +2381,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-8.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-8.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-8.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2429,7 +2393,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-5.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-5.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 07.12.2026\, 09:23 Uhr
+ abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-5.l-L1
 END:VEVENT
@@ -2441,8 +2405,8 @@ DTEND:20270922T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-15.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-15.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-15.l-
  L1
 END:VEVENT
@@ -2460,8 +2424,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-10.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbs
- thilfe-krebs/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ thilfe-krebs/var/ri-10.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  10.l-L1
 END:VEVENT
@@ -2473,8 +2437,8 @@ DTEND:20271006T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-16.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-16.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-16.l-
  L1
 END:VEVENT
@@ -2491,7 +2455,7 @@ DESCRIPTION:Jeden 2. Dienstag im Monat kann die Technik unserer Wassermü
  urierten und 2023 als Museum eröffneten[..]\nhttps://beelitz.de/events/
  technikvorfuehrung-in-der-wassermuehle-vogel/var/ri-11.l-L1\n\nQuelle: h
  ttps://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-vogel/va
- r/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ r/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/technikvorfuehrung-in-der-wassermuehle-voge
  l/var/ri-11.l-L1
 END:VEVENT
@@ -2503,8 +2467,8 @@ DTEND:20271012T173000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-7.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ nitus-beelitz/var/ri-7.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-7
  .l-L1
 END:VEVENT
@@ -2522,7 +2486,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-9.l-L1\n\nQuelle: http
  s://beelitz.de/events/fichtenwalder-helfen-2/var/ri-9.l-L1\nZuletzt mit 
- beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-9.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2533,7 +2497,7 @@ DTEND:20271016
 SUMMARY:54. PRS HAVELLANDRALLYE "Durch den Fläming"
 DESCRIPTION:https://beelitz.de/events/54-prs-havellandrallye-durch-den-fl
  aeming/\n\nQuelle: https://beelitz.de/events/54-prs-havellandrallye-durc
- h-den-flaeming/\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 09:23 
+ h-den-flaeming/\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 03:08 
  Uhr
 URL:https://beelitz.de/events/54-prs-havellandrallye-durch-den-flaeming/
 END:VEVENT
@@ -2546,7 +2510,7 @@ SUMMARY:54. PRS HAVELLANDRALLYE "Durch den Fläming"
 DESCRIPTION:https://beelitz.de/events/54-prs-havellandrallye-durch-den-fl
  aeming/var/ri-1.l-L1\n\nQuelle: https://beelitz.de/events/54-prs-havella
  ndrallye-durch-den-flaeming/var/ri-1.l-L1\nZuletzt mit beelitz.de abgegl
- ichen: 07.12.2026\, 09:23 Uhr
+ ichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/54-prs-havellandrallye-durch-den-flaeming/v
  ar/ri-1.l-L1
 END:VEVENT
@@ -2559,7 +2523,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-6.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-6.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 07.12.2026\, 09:23 Uhr
+ abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-6.l-L1
 END:VEVENT
@@ -2571,8 +2535,8 @@ DTEND:20271020T164500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-17.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-17.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-17.l-
  L1
 END:VEVENT
@@ -2590,8 +2554,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-11.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbs
- thilfe-krebs/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ thilfe-krebs/var/ri-11.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  11.l-L1
 END:VEVENT
@@ -2603,8 +2567,8 @@ DTEND:20271103T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-18.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-18.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-18.l-
  L1
 END:VEVENT
@@ -2616,8 +2580,8 @@ DTEND:20271109T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-8.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ nitus-beelitz/var/ri-8.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-8
  .l-L1
 END:VEVENT
@@ -2635,7 +2599,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-10.l-L1\n\nQuelle: htt
  ps://beelitz.de/events/fichtenwalder-helfen-2/var/ri-10.l-L1\nZuletzt mi
- t beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ t beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-10.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2647,7 +2611,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-7.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-7.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 07.12.2026\, 09:23 Uhr
+ abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-7.l-L1
 END:VEVENT
@@ -2659,8 +2623,8 @@ DTEND:20271117T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-19.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-19.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-19.l-
  L1
 END:VEVENT
@@ -2672,8 +2636,8 @@ DTEND:20271201T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-20.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-20.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-20.l-
  L1
 END:VEVENT
@@ -2691,8 +2655,8 @@ DESCRIPTION:Die Frauenselbsthilfe Krebs ist einer der größten und älte
  lpunkt. Du kannst Deine Erfahrungen teilen\, Fragen stellen und Kraft au
  s[..]\nhttps://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var
  /ri-12.l-L1\n\nQuelle: https://beelitz.de/events/treffen-der-frauenselbs
- thilfe-krebs/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ thilfe-krebs/var/ri-12.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/treffen-der-frauenselbsthilfe-krebs/var/ri-
  12.l-L1
 END:VEVENT
@@ -2710,7 +2674,7 @@ DESCRIPTION:Haben auch Sie einige Fragen\, die Ihnen bisher keiner beantw
   Herr Elze zu Vorschriften und Regelungen Herr Grumptmann zu[..]\nhttps:
  //beelitz.de/events/fichtenwalder-helfen-2/var/ri-11.l-L1\n\nQuelle: htt
  ps://beelitz.de/events/fichtenwalder-helfen-2/var/ri-11.l-L1\nZuletzt mi
- t beelitz.de abgeglichen: 07.12.2026\, 09:23 Uhr
+ t beelitz.de abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/fichtenwalder-helfen-2/var/ri-11.l-L1
 END:VEVENT
 BEGIN:VEVENT
@@ -2721,7 +2685,7 @@ DTEND:20271212
 SUMMARY:Lichterglanz Busendorf
 DESCRIPTION:https://beelitz.de/events/lichterglanz-busendorf/\n\nQuelle: 
  https://beelitz.de/events/lichterglanz-busendorf/\nZuletzt mit beelitz.d
- e abgeglichen: 07.12.2026\, 09:23 Uhr
+ e abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/lichterglanz-busendorf/
 END:VEVENT
 BEGIN:VEVENT
@@ -2733,7 +2697,7 @@ SUMMARY:Sicher - mobil Veranstaltung der Verkehrswacht
 DESCRIPTION:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verk
  ehrswacht/var/ri-8.l-L1\n\nQuelle: https://beelitz.de/events/sicher-mobi
  l-veranstaltung-der-verkehrswacht/var/ri-8.l-L1\nZuletzt mit beelitz.de 
- abgeglichen: 07.12.2026\, 09:23 Uhr
+ abgeglichen: 08.12.2026\, 03:08 Uhr
 URL:https://beelitz.de/events/sicher-mobil-veranstaltung-der-verkehrswach
  t/var/ri-8.l-L1
 END:VEVENT
@@ -2745,8 +2709,8 @@ DTEND:20271214T183000Z
 SUMMARY:Selbsthilfegruppe Tinnitus Beelitz
 DESCRIPTION:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/
  var/ri-9.l-L1\n\nQuelle: https://beelitz.de/events/selbsthilfegruppe-tin
- nitus-beelitz/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2
- 026\, 09:23 Uhr
+ nitus-beelitz/var/ri-9.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2
+ 026\, 03:08 Uhr
 URL:https://beelitz.de/events/selbsthilfegruppe-tinnitus-beelitz/var/ri-9
  .l-L1
 END:VEVENT
@@ -2758,8 +2722,8 @@ DTEND:20271215T174500Z
 SUMMARY:Erzähl-Treff für Trauernde
 DESCRIPTION:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/
  ri-21.l-L1\n\nQuelle: https://beelitz.de/events/erzaehl-treff-fuer-traue
- rnde-4/var/ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 07.12.2026\, 
- 09:23 Uhr
+ rnde-4/var/ri-21.l-L1\nZuletzt mit beelitz.de abgeglichen: 08.12.2026\, 
+ 03:08 Uhr
 URL:https://beelitz.de/events/erzaehl-treff-fuer-trauernde-4/var/ri-21.l-
  L1
 END:VEVENT
